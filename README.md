@@ -14,6 +14,8 @@ GitScope fetches a GitHub user's complete profile, repositories, languages, cont
 
 > Stores profile metadata, top 20 repositories, language breakdown, 365-day contribution heatmap, social accounts, and org memberships.
 
+**🚀 Live API:** [https://gitscope-r1m0.onrender.com](https://gitscope-r1m0.onrender.com)
+
 <p align="center">
 <strong><a href="#use-cases">Use Cases</a> · <a href="#key-features">Key Features</a> · <a href="#setup">Setup</a> · <a href="#how-to-use-the-api">How to Use</a></strong>
 </p>
@@ -126,7 +128,7 @@ GitScope works in two steps: **analyze** a user first (fetches from GitHub & sto
 ### Analyze a user
 
 ```bash
-curl -X POST http://localhost:3000/api/profiles/analyze \
+curl -X POST https://gitscope-r1m0.onrender.com/api/profiles/analyze \
   -H "Content-Type: application/json" \
   -d '{"username": "torvalds"}'
 ```
@@ -136,7 +138,7 @@ This calls GitHub's API, calculates stats, and saves everything to your database
 ### Read a profile
 
 ```bash
-curl http://localhost:3000/api/profiles/torvalds
+curl https://gitscope-r1m0.onrender.com/api/profiles/torvalds
 ```
 
 This reads directly from your database — instant response, no rate limit concerns.
